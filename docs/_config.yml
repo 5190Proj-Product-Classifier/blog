@@ -1,0 +1,11 @@
+title: My Blog
+description: Notes, ideas, and things I’m learning.
+theme: minima
+# This repository is a project site, so it is served under /blog.
+baseurl: /blog
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+header_pages: []
+show_excerpts: true
