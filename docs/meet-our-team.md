@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Meet our Team
+title: Meet Our Team
 permalink: /meet-our-team/
 ---
 

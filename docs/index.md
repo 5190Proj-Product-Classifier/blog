@@ -10,7 +10,7 @@ Welcome to our blog! We hope you find our analysis interesting.
 
 Our team trained a model to classify clothing products based on their description as either a "men's" or "women's" product. We specifically selected for items that were shared between categories, excluding any unisex categories, or categories only belonging to one gendered department (for example, "skirts", which often only appears in women's departments). Data was sourced from Banana Republic, J.Crew, Old Navy, Gap, and Calvin Klein. 
 
-In total, we had 2542 data points which we trained with an 80-20 training/test split. Our initial neural network classifier had an 87.4\% test accuracy, our subsequent inference model had a 95.06\% test accuracy and our final inference model on our "cleaned" dataset had a 94.27\% test accuracy. 
+In total, we had 2542 data points which we trained with an 80-20 training/test split. Our initial neural network classifier had an 87.4% test accuracy, our subsequent inference model had a 95.06% test accuracy and our final inference model on our "cleaned" dataset had a 94.27% test accuracy. 
 
 We found that certain words and phrases did push our classification to predict product label as 'men' or 'women'. Most were standard and based on general stylistic differences between men's and women's clothing, but some others were more indicative of societal implications of men's and women's fashion.
 
@@ -22,9 +22,9 @@ We restricted our dataset to only types of clothing items that were shared by bo
 
 ## Model and Data Curation
 
-As described in the 'Overview' section, we tried two types of classifiers. First, a neural network (that was very similar to one we'd trained for our initial project). This got 87.4\% accuracy on our test data (we did an 80/20 split across our dataset for training and test data, into 2028 training rows and 506 test rows). 
+As described in the 'Overview' section, we tried two types of classifiers. First, a neural network (that was very similar to one we'd trained for our initial project). This got 87.4% accuracy on our test data (we did an 80/20 split across our dataset for training and test data, into 2028 training rows and 506 test rows). 
 
-Next, we attempted a linear inference model, also very closely adapted from the one we used on our initial news classification project. It used a linear SVM and TF-IDF. This had a 95.06\% accuracy on our test data. The linear inference model also made it easier to read which words (or set of words) would push predictions towards one of the labels, "men" or "women". 
+Next, we attempted a linear inference model, also very closely adapted from the one we used on our initial news classification project. It used a linear SVM and TF-IDF. This had a 95.06% accuracy on our test data. The linear inference model also made it easier to read which words (or set of words) would push predictions towards one of the labels, "men" or "women". 
 
 Our dataset consisted of product descriptions (taken directly from product pages) and the true label of the product (also scraped directly). After our initial test run, we cleaned our dataset to remove certain types of words: copyrights, trademarks, and licensing information. This actually did have some implications on our test accuracy and findings (see below). 
 

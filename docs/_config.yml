@@ -1,7 +1,6 @@
 title: CIS 5190 Project Exploration
 description: As an extension of our CIS 5190 Project for Classification, our team trained a model to classify clothing products based on their descriptions as either for men or women.
 theme: minima
-# This repository is a project site, so it is served under /blog.
 baseurl: /blog
 plugins:
   - jekyll-feed
