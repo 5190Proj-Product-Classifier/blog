@@ -34,94 +34,90 @@ We measured the "mean contribution" of each word and set of words towards a pred
 
 Signals for women's clothing largely had to do with fit and silhouette, like "cropped", "oversized" and "waist". In contrast, men's clothing signals were more about form and function, like "pockets" and "rib". From the test run on our cleaned dataset, here are the top 10 terms pushing towards each label: 
 
-<div class="term-panels">
-  <section class="term-panel term-panel--men" aria-labelledby="top-10-men">
-    <h3 id="top-10-men">Top 10 · Toward men</h3>
-    <ol class="term-list">
-      <li class="term-item" style="--bar-width: 100%"><span class="term-rank">01</span><span class="term-name">m</span><span class="term-metrics"><span class="term-score">−0.1207</span><span class="term-count">215 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 77.3%"><span class="term-rank">02</span><span class="term-name">heavyweight</span><span class="term-metrics"><span class="term-score">−0.0933</span><span class="term-count">22 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 75.9%"><span class="term-rank">03</span><span class="term-name">rib</span><span class="term-metrics"><span class="term-score">−0.0915</span><span class="term-count">188 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 71.4%"><span class="term-rank">04</span><span class="term-name">spread</span><span class="term-metrics"><span class="term-score">−0.0862</span><span class="term-count">68 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 65.1%"><span class="term-rank">05</span><span class="term-name">standard</span><span class="term-metrics"><span class="term-score">−0.0786</span><span class="term-count">43 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 60.9%"><span class="term-rank">06</span><span class="term-name">drawstring</span><span class="term-metrics"><span class="term-score">−0.0735</span><span class="term-count">110 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 54.1%"><span class="term-rank">07</span><span class="term-name">pockets</span><span class="term-metrics"><span class="term-score">−0.0653</span><span class="term-count">704 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 53%"><span class="term-rank">08</span><span class="term-name">quarter</span><span class="term-metrics"><span class="term-score">−0.0640</span><span class="term-count">34 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 51.6%"><span class="term-rank">09</span><span class="term-name">pullover</span><span class="term-metrics"><span class="term-score">−0.0623</span><span class="term-count">85 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 49.4%"><span class="term-rank">10</span><span class="term-name">banded</span><span class="term-metrics"><span class="term-score">−0.0596</span><span class="term-count">39 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-    </ol>
-  </section>
+<div style="margin: 1rem 0 1.5rem; padding: 0.8rem 1rem; border: 1px solid #e4e6e7; border-left: 3px solid #687b8a; border-radius: 5px; background: #fafafa;">
+  <strong>Terms pushing toward men:</strong>
+  <div style="margin-top: 0.35rem; line-height: 1.65;">
+      <div style="padding-left: 1rem;">m: -0.1207 (present in 215 descriptions)</div>
+      <div style="padding-left: 1rem;">heavyweight: -0.0933 (present in 22 descriptions)</div>
+      <div style="padding-left: 1rem;">rib: -0.0915 (present in 188 descriptions)</div>
+      <div style="padding-left: 1rem;">spread: -0.0862 (present in 68 descriptions)</div>
+      <div style="padding-left: 1rem;">standard: -0.0786 (present in 43 descriptions)</div>
+      <div style="padding-left: 1rem;">drawstring: -0.0735 (present in 110 descriptions)</div>
+      <div style="padding-left: 1rem;">pockets: -0.0653 (present in 704 descriptions)</div>
+      <div style="padding-left: 1rem;">quarter: -0.0640 (present in 34 descriptions)</div>
+      <div style="padding-left: 1rem;">pullover: -0.0623 (present in 85 descriptions)</div>
+      <div style="padding-left: 1rem;">banded: -0.0596 (present in 39 descriptions)</div>
+  </div>
+</div>
 
-  <section class="term-panel term-panel--women" aria-labelledby="top-10-women">
-    <h3 id="top-10-women">Top 10 · Toward women</h3>
-    <ol class="term-list">
-      <li class="term-item" style="--bar-width: 100%"><span class="term-rank">01</span><span class="term-name">tie</span><span class="term-metrics"><span class="term-score">+0.1383</span><span class="term-count">23 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 89%"><span class="term-rank">02</span><span class="term-name">wide</span><span class="term-metrics"><span class="term-score">+0.1233</span><span class="term-count">85 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 88.1%"><span class="term-rank">03</span><span class="term-name">elasticized</span><span class="term-metrics"><span class="term-score">+0.1219</span><span class="term-count">50 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 87.7%"><span class="term-rank">04</span><span class="term-name">high</span><span class="term-metrics"><span class="term-score">+0.1213</span><span class="term-count">172 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 77.9%"><span class="term-rank">05</span><span class="term-name">cropped</span><span class="term-metrics"><span class="term-score">+0.1078</span><span class="term-count">80 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 77.7%"><span class="term-rank">06</span><span class="term-name">length</span><span class="term-metrics"><span class="term-score">+0.1075</span><span class="term-count">194 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 70.1%"><span class="term-rank">07</span><span class="term-name">oversized</span><span class="term-metrics"><span class="term-score">+0.0974</span><span class="term-count">81 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 62.3%"><span class="term-rank">08</span><span class="term-name">waist</span><span class="term-metrics"><span class="term-score">+0.0861</span><span class="term-count">365 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 55%"><span class="term-rank">09</span><span class="term-name">waisted</span><span class="term-metrics"><span class="term-score">+0.0762</span><span class="term-count">20 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 54.6%"><span class="term-rank">10</span><span class="term-name">straps</span><span class="term-metrics"><span class="term-score">+0.0755</span><span class="term-count">21 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-    </ol>
-  </section>
+<div style="margin: 1rem 0 1.5rem; padding: 0.8rem 1rem; border: 1px solid #e4e6e7; border-left: 3px solid #a8755f; border-radius: 5px; background: #fafafa;">
+  <strong>Terms pushing toward women:</strong>
+  <div style="margin-top: 0.35rem; line-height: 1.65;">
+      <div style="padding-left: 1rem;">tie: +0.1383 (present in 23 descriptions)</div>
+      <div style="padding-left: 1rem;">wide: +0.1233 (present in 85 descriptions)</div>
+      <div style="padding-left: 1rem;">elasticized: +0.1219 (present in 50 descriptions)</div>
+      <div style="padding-left: 1rem;">high: +0.1213 (present in 172 descriptions)</div>
+      <div style="padding-left: 1rem;">cropped: +0.1078 (present in 80 descriptions)</div>
+      <div style="padding-left: 1rem;">length: +0.1075 (present in 194 descriptions)</div>
+      <div style="padding-left: 1rem;">oversized: +0.0974 (present in 81 descriptions)</div>
+      <div style="padding-left: 1rem;">waist: +0.0861 (present in 365 descriptions)</div>
+      <div style="padding-left: 1rem;">waisted: +0.0762 (present in 20 descriptions)</div>
+      <div style="padding-left: 1rem;">straps: +0.0755 (present in 21 descriptions)</div>
+  </div>
 </div>
 
 Here are the top 20 words and two-word phrases pushing towards each label:
 
-<div class="term-panels">
-  <section class="term-panel term-panel--men" aria-labelledby="top-20-men">
-    <h3 id="top-20-men">Top 20 · Toward men</h3>
-    <ol class="term-list">
-      <li class="term-item" style="--bar-width: 100%"><span class="term-rank">01</span><span class="term-name">trim pullover</span><span class="term-metrics"><span class="term-score">−0.1822</span><span class="term-count">24 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 69.2%"><span class="term-rank">02</span><span class="term-name">cotton t</span><span class="term-metrics"><span class="term-score">−0.1264</span><span class="term-count">41 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 68.9%"><span class="term-rank">03</span><span class="term-name">standard fit</span><span class="term-metrics"><span class="term-score">−0.1255</span><span class="term-count">26 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 66.2%"><span class="term-rank">04</span><span class="term-name">size m</span><span class="term-metrics"><span class="term-score">−0.1207</span><span class="term-count">215 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 66.2%"><span class="term-rank">05</span><span class="term-name">m</span><span class="term-metrics"><span class="term-score">−0.1207</span><span class="term-count">215 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 61.7%"><span class="term-rank">06</span><span class="term-name">fit spread</span><span class="term-metrics"><span class="term-score">−0.1124</span><span class="term-count">20 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 61.5%"><span class="term-rank">07</span><span class="term-name">collar short</span><span class="term-metrics"><span class="term-score">−0.1121</span><span class="term-count">32 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 53.3%"><span class="term-rank">08</span><span class="term-name">knit collar</span><span class="term-metrics"><span class="term-score">−0.0975</span><span class="term-count">24 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 51.6%"><span class="term-rank">09</span><span class="term-name">hip pockets</span><span class="term-metrics"><span class="term-score">−0.0943</span><span class="term-count">24 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 50.2%"><span class="term-rank">10</span><span class="term-name">rib</span><span class="term-metrics"><span class="term-score">−0.0915</span><span class="term-count">188 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 48.2%"><span class="term-rank">11</span><span class="term-name">spread collar</span><span class="term-metrics"><span class="term-score">−0.0878</span><span class="term-count">66 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 47.3%"><span class="term-rank">12</span><span class="term-name">spread</span><span class="term-metrics"><span class="term-score">−0.0862</span><span class="term-count">68 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 45.3%"><span class="term-rank">13</span><span class="term-name">heavyweight</span><span class="term-metrics"><span class="term-score">−0.0827</span><span class="term-count">22 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 43.9%"><span class="term-rank">14</span><span class="term-name">rib knit</span><span class="term-metrics"><span class="term-score">−0.0800</span><span class="term-count">161 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 43.1%"><span class="term-rank">15</span><span class="term-name">standard</span><span class="term-metrics"><span class="term-score">−0.0786</span><span class="term-count">43 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 40.3%"><span class="term-rank">16</span><span class="term-name">drawstring</span><span class="term-metrics"><span class="term-score">−0.0735</span><span class="term-count">110 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 40%"><span class="term-rank">17</span><span class="term-name">fit mid</span><span class="term-metrics"><span class="term-score">−0.0729</span><span class="term-count">35 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 39.1%"><span class="term-rank">18</span><span class="term-name">pockets back</span><span class="term-metrics"><span class="term-score">−0.0712</span><span class="term-count">127 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 36.8%"><span class="term-rank">19</span><span class="term-name">pullover style</span><span class="term-metrics"><span class="term-score">−0.0672</span><span class="term-count">41 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 36.4%"><span class="term-rank">20</span><span class="term-name">monologo at</span><span class="term-metrics"><span class="term-score">−0.0663</span><span class="term-count">25 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-    </ol>
-  </section>
+<div style="margin: 1rem 0 1.5rem; padding: 0.8rem 1rem; border: 1px solid #e4e6e7; border-left: 3px solid #687b8a; border-radius: 5px; background: #fafafa;">
+  <strong>Terms pushing toward men:</strong>
+  <div style="margin-top: 0.35rem; line-height: 1.65;">
+      <div style="padding-left: 1rem;">trim pullover: -0.1822 (present in 24 descriptions)</div>
+      <div style="padding-left: 1rem;">cotton t: -0.1264 (present in 41 descriptions)</div>
+      <div style="padding-left: 1rem;">standard fit: -0.1255 (present in 26 descriptions)</div>
+      <div style="padding-left: 1rem;">size m: -0.1207 (present in 215 descriptions)</div>
+      <div style="padding-left: 1rem;">m: -0.1207 (present in 215 descriptions)</div>
+      <div style="padding-left: 1rem;">fit spread: -0.1124 (present in 20 descriptions)</div>
+      <div style="padding-left: 1rem;">collar short: -0.1121 (present in 32 descriptions)</div>
+      <div style="padding-left: 1rem;">knit collar: -0.0975 (present in 24 descriptions)</div>
+      <div style="padding-left: 1rem;">hip pockets: -0.0943 (present in 24 descriptions)</div>
+      <div style="padding-left: 1rem;">rib: -0.0915 (present in 188 descriptions)</div>
+      <div style="padding-left: 1rem;">spread collar: -0.0878 (present in 66 descriptions)</div>
+      <div style="padding-left: 1rem;">spread: -0.0862 (present in 68 descriptions)</div>
+      <div style="padding-left: 1rem;">heavyweight: -0.0827 (present in 22 descriptions)</div>
+      <div style="padding-left: 1rem;">rib knit: -0.0800 (present in 161 descriptions)</div>
+      <div style="padding-left: 1rem;">standard: -0.0786 (present in 43 descriptions)</div>
+      <div style="padding-left: 1rem;">drawstring: -0.0735 (present in 110 descriptions)</div>
+      <div style="padding-left: 1rem;">fit mid: -0.0729 (present in 35 descriptions)</div>
+      <div style="padding-left: 1rem;">pockets back: -0.0712 (present in 127 descriptions)</div>
+      <div style="padding-left: 1rem;">pullover style: -0.0672 (present in 41 descriptions)</div>
+      <div style="padding-left: 1rem;">monologo at: -0.0663 (present in 25 descriptions)</div>
+  </div>
+</div>
 
-  <section class="term-panel term-panel--women" aria-labelledby="top-20-women">
-    <h3 id="top-20-women">Top 20 · Toward women</h3>
-    <ol class="term-list">
-      <li class="term-item" style="--bar-width: 100%"><span class="term-rank">01</span><span class="term-name">neck short</span><span class="term-metrics"><span class="term-score">+0.1458</span><span class="term-count">112 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 94.9%"><span class="term-rank">02</span><span class="term-name">tie</span><span class="term-metrics"><span class="term-score">+0.1383</span><span class="term-count">23 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 84.6%"><span class="term-rank">03</span><span class="term-name">wide</span><span class="term-metrics"><span class="term-score">+0.1233</span><span class="term-count">85 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 83.6%"><span class="term-rank">04</span><span class="term-name">elasticized</span><span class="term-metrics"><span class="term-score">+0.1219</span><span class="term-count">50 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 83.2%"><span class="term-rank">05</span><span class="term-name">high</span><span class="term-metrics"><span class="term-score">+0.1213</span><span class="term-count">172 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 73.9%"><span class="term-rank">06</span><span class="term-name">cropped</span><span class="term-metrics"><span class="term-score">+0.1078</span><span class="term-count">80 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 73.7%"><span class="term-rank">07</span><span class="term-name">length</span><span class="term-metrics"><span class="term-score">+0.1075</span><span class="term-count">194 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 73.2%"><span class="term-rank">08</span><span class="term-name">size s</span><span class="term-metrics"><span class="term-score">+0.1067</span><span class="term-count">244 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 69.3%"><span class="term-rank">09</span><span class="term-name">shoulder sleeves</span><span class="term-metrics"><span class="term-score">+0.1011</span><span class="term-count">28 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 67%"><span class="term-rank">10</span><span class="term-name">oversized</span><span class="term-metrics"><span class="term-score">+0.0974</span><span class="term-count">81 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 63.1%"><span class="term-rank">11</span><span class="term-name">drop shoulder</span><span class="term-metrics"><span class="term-score">+0.0927</span><span class="term-count">30 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 60.6%"><span class="term-rank">12</span><span class="term-name">slightly cropped</span><span class="term-metrics"><span class="term-score">+0.0883</span><span class="term-count">27 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 59.1%"><span class="term-rank">13</span><span class="term-name">waist</span><span class="term-metrics"><span class="term-score">+0.0861</span><span class="term-count">365 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 57.8%"><span class="term-rank">14</span><span class="term-name">wide leg</span><span class="term-metrics"><span class="term-score">+0.0843</span><span class="term-count">65 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 55.6%"><span class="term-rank">15</span><span class="term-name">classic straight</span><span class="term-metrics"><span class="term-score">+0.0815</span><span class="term-count">21 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 55.3%"><span class="term-rank">16</span><span class="term-name">vented sides</span><span class="term-metrics"><span class="term-score">+0.0806</span><span class="term-count">21 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 53%"><span class="term-rank">17</span><span class="term-name">high rise</span><span class="term-metrics"><span class="term-score">+0.0774</span><span class="term-count">97 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 52.3%"><span class="term-rank">18</span><span class="term-name">waisted</span><span class="term-metrics"><span class="term-score">+0.0762</span><span class="term-count">20 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 51.8%"><span class="term-rank">19</span><span class="term-name">straps</span><span class="term-metrics"><span class="term-score">+0.0755</span><span class="term-count">21 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-      <li class="term-item" style="--bar-width: 50.5%"><span class="term-rank">20</span><span class="term-name">stripes</span><span class="term-metrics"><span class="term-score">+0.0736</span><span class="term-count">33 descriptions</span></span><span class="term-bar" aria-hidden="true"><span></span></span></li>
-    </ol>
-  </section>
+<div style="margin: 1rem 0 1.5rem; padding: 0.8rem 1rem; border: 1px solid #e4e6e7; border-left: 3px solid #a8755f; border-radius: 5px; background: #fafafa;">
+  <strong>Terms pushing toward women:</strong>
+  <div style="margin-top: 0.35rem; line-height: 1.65;">
+      <div style="padding-left: 1rem;">neck short: +0.1458 (present in 112 descriptions)</div>
+      <div style="padding-left: 1rem;">tie: +0.1383 (present in 23 descriptions)</div>
+      <div style="padding-left: 1rem;">wide: +0.1233 (present in 85 descriptions)</div>
+      <div style="padding-left: 1rem;">elasticized: +0.1219 (present in 50 descriptions)</div>
+      <div style="padding-left: 1rem;">high: +0.1213 (present in 172 descriptions)</div>
+      <div style="padding-left: 1rem;">cropped: +0.1078 (present in 80 descriptions)</div>
+      <div style="padding-left: 1rem;">length: +0.1075 (present in 194 descriptions)</div>
+      <div style="padding-left: 1rem;">size s: +0.1067 (present in 244 descriptions)</div>
+      <div style="padding-left: 1rem;">shoulder sleeves: +0.1011 (present in 28 descriptions)</div>
+      <div style="padding-left: 1rem;">oversized: +0.0974 (present in 81 descriptions)</div>
+      <div style="padding-left: 1rem;">drop shoulder: +0.0927 (present in 30 descriptions)</div>
+      <div style="padding-left: 1rem;">slightly cropped: +0.0883 (present in 27 descriptions)</div>
+      <div style="padding-left: 1rem;">waist: +0.0861 (present in 365 descriptions)</div>
+      <div style="padding-left: 1rem;">wide leg: +0.0843 (present in 65 descriptions)</div>
+      <div style="padding-left: 1rem;">classic straight: +0.0815 (present in 21 descriptions)</div>
+      <div style="padding-left: 1rem;">vented sides: +0.0806 (present in 21 descriptions)</div>
+      <div style="padding-left: 1rem;">high rise: +0.0774 (present in 97 descriptions)</div>
+      <div style="padding-left: 1rem;">waisted: +0.0762 (present in 20 descriptions)</div>
+      <div style="padding-left: 1rem;">straps: +0.0755 (present in 21 descriptions)</div>
+      <div style="padding-left: 1rem;">stripes: +0.0736 (present in 33 descriptions)</div>
+  </div>
 </div>
 
 Another item to note was that "m" and "size m" indicated men's clothing, compared to "size s" indicating women's clothing. This is a bit of a leak, as it's not necessarily a vocabulary signal, but rather that the models for men's clothing are often wearing a size medium, and the models for women's clothing are often wearing a size small. This is reflective of women's fashion often being designed for and modeled on leaner bodies, and men's fashion having a different standard even for models. 
